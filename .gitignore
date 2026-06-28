@@ -1,0 +1,23 @@
+# WordPress 敏感配置 (含数据库密码)
+wp-config.php
+
+# 媒体上传文件（大文件，不应进 git）
+wp-content/uploads/
+
+# 升级缓存
+wp-content/upgrade/
+
+# 服务器环境配置
+.htaccess
+.user.ini
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Ai1WM 备份
+wp-content/ai1wm-backups/*.wpress
+
+# 日志
+*.log
+error_log
